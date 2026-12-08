@@ -38,7 +38,7 @@ describe('create-nextpress', () => {
 
 describe('cli', () => {
   it('reports version, help, config and doctor', () => {
-    expect(node([cli, '--version'], root).trim()).toBe('0.1.1');
+    expect(node([cli, '--version'], root).trim()).toBe('0.1.2');
     expect(node([cli, '--help'], root)).toMatch(/build[\s\S]*dev[\s\S]*config[\s\S]*doctor/);
     expect(JSON.parse(node([cli, 'config'], root)).slug).toBe('my-website');
     expect(node([cli, 'doctor'], root)).toMatch(/Project: my-website/);

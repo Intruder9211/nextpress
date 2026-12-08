@@ -1,6 +1,6 @@
 {
   "name": "nextpresswp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "files": [
     "bin",
@@ -13,7 +13,7 @@
     "commander": "^15.1.0",
     "@inquirer/prompts": "^9.0.0",
     "@nextpresswp/schema": "0.1.1",
-    "@nextpresswp/parser-html": "0.1.1",
+    "@nextpresswp/parser-html": "0.1.2",
     "@nextpresswp/parser-figma": "0.1.1",
     "@nextpresswp/ai": "0.1.1",
     "@nextpresswp/figma-auth": "0.1.1",

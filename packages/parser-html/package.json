@@ -1,6 +1,6 @@
 {
   "name": "@nextpresswp/parser-html",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "type": "module",
   "exports": {
     ".": "./dist/index.js"
@@ -10,8 +10,8 @@
     "dist"
   ],
   "dependencies": {
-    "@nextpresswp/core": "0.1.0",
-    "@nextpresswp/schema": "0.1.0",
+    "@nextpresswp/core": "0.1.1",
+    "@nextpresswp/schema": "0.1.1",
     "parse5": "^8.0.0",
     "postcss": "^8.5.0"
   },

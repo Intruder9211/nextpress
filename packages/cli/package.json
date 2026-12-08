@@ -1,23 +1,23 @@
 {
   "name": "nextpresswp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "files": [
     "bin",
     "dist"
   ],
   "dependencies": {
-    "@nextpresswp/core": "0.1.0",
-    "@nextpresswp/generator": "0.1.0",
-    "@nextpresswp/preview": "0.1.0",
+    "@nextpresswp/core": "0.1.1",
+    "@nextpresswp/generator": "0.1.1",
+    "@nextpresswp/preview": "0.1.1",
     "commander": "^15.1.0",
     "@inquirer/prompts": "^9.0.0",
-    "@nextpresswp/schema": "0.1.0",
-    "@nextpresswp/parser-html": "0.1.0",
-    "@nextpresswp/parser-figma": "0.1.0",
-    "@nextpresswp/ai": "0.1.0",
-    "@nextpresswp/figma-auth": "0.1.0",
-    "@nextpresswp/validator": "0.1.0"
+    "@nextpresswp/schema": "0.1.1",
+    "@nextpresswp/parser-html": "0.1.1",
+    "@nextpresswp/parser-figma": "0.1.1",
+    "@nextpresswp/ai": "0.1.1",
+    "@nextpresswp/figma-auth": "0.1.1",
+    "@nextpresswp/validator": "0.1.1"
   },
   "engines": {
     "node": ">=22.12"

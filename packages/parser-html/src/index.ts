@@ -5,6 +5,7 @@ import { SCHEMA_VERSION, assertSiteSchema, mergeReviews, type Design, type PageD
 import postcss from 'postcss';
 import { buildDocument } from './document.js';
 import { parseHtmlPage, type SectionTargets } from './page.js';
+import { isSpaShell, prerenderHtmlFile } from './prerender.js';
 
 const KINDS: [SiteSchema['assets'][number]['kind'], RegExp][] = [
   ['style', /\.css$/i],
@@ -76,7 +77,15 @@ export async function readDesign(designDir: string, saved?: Partial<SiteSchema>)
   };
   for (const file of htmlFiles) {
     const name = file.slice(0, -5);
-    const html = (await readFile(path.join(designDir, file), 'utf8')).replace(/^\uFEFF/, '');
+    const fullPath = path.join(designDir, file);
+    let html = (await readFile(fullPath, 'utf8')).replace(/^\uFEFF/, '');
+    if (isSpaShell(html)) {
+      const rendered = await prerenderHtmlFile(fullPath);
+      if (rendered) {
+        html = rendered;
+        warnings.push(`Pre-rendered JS-bundled page: ${file}`);
+      }
+    }
     const parsed = parseHtmlPage(name, html);
     pages.push(parsed.page);
     // Targets are tied to the section objects, whose ids may change during reconciliation.
@@ -85,6 +94,12 @@ export async function readDesign(designDir: string, saved?: Partial<SiteSchema>)
     parsed.inlineCss.forEach((css) => readCss(file, css));
     if (!parsed.hasViewport) issues.push({ file, message: 'No viewport meta tag in the source (the generated plugin adds one)' });
     if (!parsed.page.sections.length) issues.push({ file, message: 'No sections detected' });
+    if (isSpaShell(html)) {
+      issues.push({
+        file,
+        message: 'Looks like a JS-bundled/SPA shell and could not be pre-rendered. Place rendered static HTML pages in design/.',
+      });
+    }
   }
 
   const styleFiles = files.filter((f) => /\.css$/i.test(f));

@@ -1,0 +1,27 @@
+{
+  "name": "nextpress",
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "bin",
+    "dist"
+  ],
+  "dependencies": {
+    "@nextpress/core": "0.1.0",
+    "@nextpress/generator": "0.1.0",
+    "@nextpress/preview": "0.1.0",
+    "commander": "^15.1.0",
+    "@inquirer/prompts": "^9.0.0",
+    "@nextpress/schema": "0.1.0",
+    "@nextpress/parser-html": "0.1.0",
+    "@nextpress/figma-auth": "0.1.0",
+    "@nextpress/validator": "0.1.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "license": "MIT",
+  "bin": {
+    "nextpress": "bin/nextpress.js"
+  }
+}

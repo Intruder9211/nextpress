@@ -1,0 +1,33 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": [
+    "src"
+  ],
+  "references": [
+    {
+      "path": "../core"
+    },
+    {
+      "path": "../generator"
+    },
+    {
+      "path": "../preview"
+    },
+    {
+      "path": "../schema"
+    },
+    {
+      "path": "../parser-html"
+    },
+    {
+      "path": "../figma-auth"
+    },
+    {
+      "path": "../validator"
+    }
+  ]
+}

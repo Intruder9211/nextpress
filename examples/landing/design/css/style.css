@@ -1,0 +1,4 @@
+body { margin: 0; font-family: Inter, sans-serif; color: #0e1116; background: #f7f7f4; }
+.site-header, section, footer { padding: 2rem; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+@media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }

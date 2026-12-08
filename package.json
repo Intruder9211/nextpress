@@ -1,0 +1,31 @@
+{
+  "name": "nextpress-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/figma-auth",
+    "packages/figma-broker",
+    "packages/schema",
+    "packages/parser-html",
+    "packages/generator",
+    "packages/validator",
+    "packages/packager",
+    "packages/preview",
+    "packages/cli",
+    "packages/create-nextpress"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "test": "tsc -b && vitest run"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "source": {
+    "type": "html"
+  },
+  "pages": [
+    {
+      "name": "index",
+      "file": "index.html",
+      "title": "Home",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "label": "Hero title",
+          "selector": "section.hero",
+          "mode": "editable",
+          "contains": [],
+          "fields": [
+            {
+              "id": "h1-1",
+              "type": "text",
+              "value": "Hero title"
+            },
+            {
+              "id": "p-1",
+              "type": "text",
+              "value": "Hero intro"
+            }
+          ],
+          "repeats": []
+        },
+        {
+          "id": "section",
+          "type": "section",
+          "label": "About us",
+          "selector": "section",
+          "mode": "editable",
+          "contains": [],
+          "fields": [
+            {
+              "id": "h2-1",
+              "type": "text",
+              "value": "About us"
+            },
+            {
+              "id": "p-1",
+              "type": "text",
+              "value": "About text"
+            }
+          ],
+          "repeats": []
+        },
+        {
+          "id": "section-2",
+          "type": "section",
+          "label": "Contact us",
+          "selector": "section",
+          "mode": "editable",
+          "contains": [],
+          "fields": [
+            {
+              "id": "h2-1",
+              "type": "text",
+              "value": "Contact us"
+            },
+            {
+              "id": "p-1",
+              "type": "text",
+              "value": "Contact text"
+            }
+          ],
+          "repeats": []
+        },
+        {
+          "id": "quotes",
+          "type": "section",
+          "label": "quotes",
+          "selector": "section#quotes",
+          "mode": "editable",
+          "contains": [],
+          "fields": [],
+          "repeats": [
+            {
+              "selector": "section#quotes > article",
+              "count": 3,
+              "mode": "dynamic",
+              "fields": [
+                {
+                  "id": "p-1",
+                  "type": "text",
+                  "value": "Quote A"
+                },
+                {
+                  "id": "p-2",
+                  "type": "text",
+                  "value": "Name A"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "styles": {
+    "files": [],
+    "colors": [],
+    "fonts": [],
+    "breakpoints": []
+  },
+  "assets": [],
+  "issues": [
+    {
+      "file": "index.html",
+      "message": "No viewport meta tag in the source (the generated plugin adds one)"
+    }
+  ]
+}

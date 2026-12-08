@@ -1,0 +1,22 @@
+{
+  "name": "@nextpress/parser-html",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@nextpress/core": "0.1.0",
+    "@nextpress/schema": "0.1.0",
+    "parse5": "^8.0.0",
+    "postcss": "^8.5.0"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,38 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/core"
+    },
+    {
+      "path": "packages/packager"
+    },
+    {
+      "path": "packages/generator"
+    },
+    {
+      "path": "packages/preview"
+    },
+    {
+      "path": "packages/cli"
+    },
+    {
+      "path": "packages/create-nextpress"
+    },
+    {
+      "path": "packages/schema"
+    },
+    {
+      "path": "packages/parser-html"
+    },
+    {
+      "path": "packages/figma-auth"
+    },
+    {
+      "path": "packages/figma-broker"
+    },
+    {
+      "path": "packages/validator"
+    }
+  ]
+}

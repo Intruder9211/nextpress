@@ -24,6 +24,12 @@
       "path": "../parser-html"
     },
     {
+      "path": "../parser-figma"
+    },
+    {
+      "path": "../ai"
+    },
+    {
       "path": "../figma-auth"
     },
     {

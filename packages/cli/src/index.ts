@@ -20,7 +20,8 @@ program
   .description('detect pages, sections and assets and save config/content-schema.json')
   .option('-r, --review', 'correct detected sections interactively')
   .option('--figma <url-or-key>', 'analyze a Figma file instead of local HTML')
-  .action(async (options: { review?: boolean; figma?: string }) => {
+  .option('--ai', 'refine unreviewed sections using your own AI API key (OPENAI_API_KEY)')
+  .action(async (options: { review?: boolean; figma?: string; ai?: boolean }) => {
     ui.banner('analyze');
     await analyze(root, options);
   });

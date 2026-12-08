@@ -9,6 +9,7 @@
     "packages/schema",
     "packages/parser-html",
     "packages/parser-figma",
+    "packages/ai",
     "packages/generator",
     "packages/validator",
     "packages/packager",

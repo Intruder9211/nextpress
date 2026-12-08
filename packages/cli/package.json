@@ -15,6 +15,7 @@
     "@nextpresswp/schema": "0.1.0",
     "@nextpresswp/parser-html": "0.1.0",
     "@nextpresswp/parser-figma": "0.1.0",
+    "@nextpresswp/ai": "0.1.0",
     "@nextpresswp/figma-auth": "0.1.0",
     "@nextpresswp/validator": "0.1.0"
   },

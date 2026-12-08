@@ -29,6 +29,9 @@
       "path": "packages/parser-figma"
     },
     {
+      "path": "packages/ai"
+    },
+    {
       "path": "packages/figma-auth"
     },
     {

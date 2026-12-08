@@ -1,9 +1,11 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { checkbox, input, select } from '@inquirer/prompts';
-import { SCHEMA_FILE, loadConfig, readSavedSchema, ui } from '@nextpress/core';
-import { readDesign } from '@nextpress/parser-html';
-import { SECTION_TYPES, assertSiteSchema, recommendMode, type Section, type SiteSchema } from '@nextpress/schema';
+import { SCHEMA_FILE, loadConfig, readSavedSchema, ui } from '@nextpresswp/core';
+import { figmaGet } from '@nextpresswp/figma-auth';
+import { extractFigmaFileKey, parseFigmaFile } from '@nextpresswp/parser-figma';
+import { readDesign } from '@nextpresswp/parser-html';
+import { SECTION_TYPES, assertSiteSchema, recommendMode, type Section, type SiteSchema } from '@nextpresswp/schema';
 
 function summary(section: Section): string {
   const parts = [`${section.fields.length} field(s)`];
@@ -72,12 +74,14 @@ async function review(schema: SiteSchema): Promise<void> {
   }
 }
 
-export async function analyze(root: string, options: { review?: boolean }): Promise<void> {
+export async function analyze(root: string, options: { review?: boolean; figma?: string }): Promise<void> {
   if (options.review && !process.stdin.isTTY) throw new Error('--review needs an interactive terminal');
   const config = await loadConfig(root);
   const file = path.join(root, SCHEMA_FILE);
   const previous = await readSavedSchema(root);
-  const { schema, lost, warnings } = await readDesign(path.join(root, config.source.dir), previous);
+  const { schema, lost, warnings } = options.figma
+    ? parseFigmaFile(await figmaGet(`/v1/files/${extractFigmaFileKey(options.figma)}`), previous)
+    : await readDesign(path.join(root, config.source.dir), previous);
   // The developer is looking at the result now, so new sections stop being pending.
   for (const page of schema.pages) for (const section of page.sections) delete section.pending;
 

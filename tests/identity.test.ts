@@ -3,9 +3,9 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { build } from '@nextpress/generator';
-import { readDesign } from '@nextpress/parser-html';
-import type { SiteSchema } from '@nextpress/schema';
+import { build } from '@nextpresswp/generator';
+import { readDesign } from '@nextpresswp/parser-html';
+import type { SiteSchema } from '@nextpresswp/schema';
 
 let root: string;
 let design: string;

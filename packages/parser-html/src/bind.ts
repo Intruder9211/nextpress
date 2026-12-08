@@ -1,5 +1,5 @@
 import { serialize, serializeOuter, type DefaultTreeAdapterTypes as T } from 'parse5';
-import { isGlobal, type ContentField, type ContentRepeat, type Section, type ValueKind } from '@nextpress/schema';
+import { isGlobal, type ContentField, type ContentRepeat, type Section, type ValueKind } from '@nextpresswp/schema';
 import { attr, isElement, walk, type Element } from './dom.js';
 import type { SectionTargets } from './page.js';
 

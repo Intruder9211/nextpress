@@ -8,6 +8,7 @@
     "packages/figma-broker",
     "packages/schema",
     "packages/parser-html",
+    "packages/parser-figma",
     "packages/generator",
     "packages/validator",
     "packages/packager",

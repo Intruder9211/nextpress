@@ -4,8 +4,8 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { loadConfig, setConfigValue } from '@nextpress/core';
-import { build } from '@nextpress/generator';
+import { loadConfig, setConfigValue } from '@nextpresswp/core';
+import { build } from '@nextpresswp/generator';
 
 const bin = (p: string) => fileURLToPath(new URL(`../packages/${p}`, import.meta.url));
 const create = bin('create-nextpress/dist/index.js');

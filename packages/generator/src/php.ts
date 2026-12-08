@@ -1,5 +1,5 @@
-import type { NextpressConfig } from '@nextpress/core';
-import type { AssetRef, PageDocument } from '@nextpress/schema';
+import type { NextpressConfig } from '@nextpresswp/core';
+import type { AssetRef, PageDocument } from '@nextpresswp/schema';
 
 const quote = (value: unknown) => `'${String(value).replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
 

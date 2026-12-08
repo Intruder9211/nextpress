@@ -1,5 +1,5 @@
 {
-  "name": "@nextpress/generator",
+  "name": "@nextpresswp/generator",
   "version": "0.1.0",
   "type": "module",
   "exports": {
@@ -10,10 +10,10 @@
     "dist"
   ],
   "dependencies": {
-    "@nextpress/core": "0.1.0",
-    "@nextpress/packager": "0.1.0",
-    "@nextpress/parser-html": "0.1.0",
-    "@nextpress/schema": "0.1.0"
+    "@nextpresswp/core": "0.1.0",
+    "@nextpresswp/packager": "0.1.0",
+    "@nextpresswp/parser-html": "0.1.0",
+    "@nextpresswp/schema": "0.1.0"
   },
   "engines": {
     "node": ">=22.12"

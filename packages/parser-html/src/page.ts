@@ -1,5 +1,5 @@
 import { parse } from 'parse5';
-import { recommendMode, type Field, type PageSchema, type Repeat, type Section, type SectionType } from '@nextpress/schema';
+import { recommendMode, type Field, type PageSchema, type Repeat, type Section, type SectionType } from '@nextpresswp/schema';
 import { attr, children, classes, isElement, textOf, walk, type Element } from './dom.js';
 
 const IGNORED = new Set(['script', 'style', 'template', 'noscript', 'link', 'meta']);

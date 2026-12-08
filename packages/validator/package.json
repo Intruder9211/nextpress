@@ -1,5 +1,5 @@
 {
-  "name": "@nextpress/validator",
+  "name": "@nextpresswp/validator",
   "version": "0.1.0",
   "type": "module",
   "exports": {
@@ -10,9 +10,9 @@
     "dist"
   ],
   "dependencies": {
-    "@nextpress/core": "0.1.0",
-    "@nextpress/generator": "0.1.0",
-    "@nextpress/schema": "0.1.0"
+    "@nextpresswp/core": "0.1.0",
+    "@nextpresswp/generator": "0.1.0",
+    "@nextpresswp/schema": "0.1.0"
   },
   "engines": {
     "node": ">=22.12"

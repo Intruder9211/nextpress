@@ -3,8 +3,8 @@ import { existsSync, watch } from 'node:fs';
 import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:net';
 import path from 'node:path';
-import { CONFIG_FILE, ui } from '@nextpress/core';
-import { build } from '@nextpress/generator';
+import { CONFIG_FILE, ui } from '@nextpresswp/core';
+import { build } from '@nextpresswp/generator';
 import { helperPlugin } from './helper.js';
 
 const PLAYGROUND = '@wp-playground/cli@3';

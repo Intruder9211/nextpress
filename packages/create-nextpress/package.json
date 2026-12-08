@@ -1,5 +1,5 @@
 {
-  "name": "create-nextpress",
+  "name": "create-nextpresswp",
   "version": "0.1.0",
   "type": "module",
   "exports": {
@@ -10,7 +10,7 @@
     "dist"
   ],
   "dependencies": {
-    "@nextpress/core": "0.1.0",
+    "@nextpresswp/core": "0.1.0",
     "@inquirer/prompts": "^9.0.0",
     "commander": "^15.1.0"
   },

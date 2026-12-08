@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import type { PageDocument, ValueKind } from '@nextpress/schema';
+import type { PageDocument, ValueKind } from '@nextpresswp/schema';
 
 interface StoredField {
   kind: ValueKind;

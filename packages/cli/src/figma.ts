@@ -1,4 +1,4 @@
-import { ui } from '@nextpress/core';
+import { ui } from '@nextpresswp/core';
 import {
   connect,
   credentialsFile,
@@ -8,7 +8,7 @@ import {
   openInBrowser,
   parseFigmaUrl,
   status,
-} from '@nextpress/figma-auth';
+} from '@nextpresswp/figma-auth';
 import type { Command } from 'commander';
 
 /** Text from a Figma file goes to the terminal without control characters. */

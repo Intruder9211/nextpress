@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { listFiles } from '@nextpress/core';
-import { SCHEMA_VERSION, assertSiteSchema, mergeReviews, type Design, type PageDocument, type Section, type SiteSchema } from '@nextpress/schema';
+import { listFiles } from '@nextpresswp/core';
+import { SCHEMA_VERSION, assertSiteSchema, mergeReviews, type Design, type PageDocument, type Section, type SiteSchema } from '@nextpresswp/schema';
 import postcss from 'postcss';
 import { buildDocument } from './document.js';
 import { parseHtmlPage, type SectionTargets } from './page.js';

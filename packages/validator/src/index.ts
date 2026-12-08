@@ -2,9 +2,9 @@ import { spawnSync } from 'node:child_process';
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { CONFIG_FILE, SCHEMA_FILE, listFiles, loadConfig, readSavedSchema } from '@nextpress/core';
-import { build } from '@nextpress/generator';
-import { assertSiteSchema } from '@nextpress/schema';
+import { CONFIG_FILE, SCHEMA_FILE, listFiles, loadConfig, readSavedSchema } from '@nextpresswp/core';
+import { build } from '@nextpresswp/generator';
+import { assertSiteSchema } from '@nextpresswp/schema';
 
 export interface Problem {
   level: 'error' | 'warn';

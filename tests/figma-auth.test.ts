@@ -9,8 +9,8 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import {
   connect, credentialsFile, deleteCredentials, figmaGet, loadCredentials,
   oauthConfig, parseFigmaUrl, saveCredentials, status,
-} from '@nextpress/figma-auth';
-import { createBroker } from '@nextpress/figma-broker';
+} from '@nextpresswp/figma-auth';
+import { createBroker } from '@nextpresswp/figma-broker';
 
 const SECRET = 'test-client-secret';
 let home: string;

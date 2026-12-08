@@ -4,7 +4,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { confirm, input } from '@inquirer/prompts';
-import { createProject, runDoctor, ui } from '@nextpress/core';
+import { createProject, runDoctor, ui } from '@nextpresswp/core';
 import { Command } from 'commander';
 
 const VERSION = '0.1.0';

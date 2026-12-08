@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { validate } from '@nextpress/validator';
+import { validate } from '@nextpresswp/validator';
 
 const example = fileURLToPath(new URL('../examples/landing', import.meta.url));
 let root: string;

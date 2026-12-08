@@ -1,9 +1,9 @@
 import { createHash } from 'node:crypto';
 import { access, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { SLUG_PATTERN, listFiles, writeSchema, loadConfig, readSavedSchema, type NextpressConfig } from '@nextpress/core';
-import { createZip } from '@nextpress/packager';
-import { readDesign } from '@nextpress/parser-html';
+import { SLUG_PATTERN, listFiles, writeSchema, loadConfig, readSavedSchema, type NextpressConfig } from '@nextpresswp/core';
+import { createZip } from '@nextpresswp/packager';
+import { readDesign } from '@nextpresswp/parser-html';
 import { buildContent } from './content.js';
 import { canvasFile, pluginFile } from './php.js';
 import { runtimeFile } from './runtime.js';

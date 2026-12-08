@@ -3,8 +3,8 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { analyzeDesign } from '@nextpress/parser-html';
-import { assertSiteSchema, mergeReviews } from '@nextpress/schema';
+import { analyzeDesign } from '@nextpresswp/parser-html';
+import { assertSiteSchema, mergeReviews } from '@nextpresswp/schema';
 
 const example = fileURLToPath(new URL('../examples/landing/design', import.meta.url));
 let design: string;

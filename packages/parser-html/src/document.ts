@@ -1,5 +1,5 @@
 import { parse, serialize, serializeOuter } from 'parse5';
-import type { PageDocument, ScriptRef, Section, StyleRef } from '@nextpress/schema';
+import type { PageDocument, ScriptRef, Section, StyleRef } from '@nextpresswp/schema';
 import { bindContent } from './bind.js';
 import type { SectionTargets } from './page.js';
 import { attr, children, isElement, walk, type Element } from './dom.js';

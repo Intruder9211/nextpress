@@ -1,7 +1,7 @@
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
 import { describe, expect, it } from 'vitest';
-import { dev, killTree } from '@nextpress/preview';
+import { dev, killTree } from '@nextpresswp/preview';
 import { helperPlugin } from '../packages/preview/dist/helper.js';
 
 describe('preview', () => {

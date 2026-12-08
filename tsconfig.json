@@ -26,6 +26,9 @@
       "path": "packages/parser-html"
     },
     {
+      "path": "packages/parser-figma"
+    },
+    {
       "path": "packages/figma-auth"
     },
     {

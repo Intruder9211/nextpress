@@ -1,5 +1,5 @@
 {
-  "name": "@nextpress/packager",
+  "name": "@nextpresswp/packager",
   "version": "0.1.0",
   "type": "module",
   "exports": {

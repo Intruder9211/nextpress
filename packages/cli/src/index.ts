@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
-import { loadConfig, runDoctor, setConfigValue, ui } from '@nextpress/core';
-import { build } from '@nextpress/generator';
-import { dev } from '@nextpress/preview';
-import { validate } from '@nextpress/validator';
+import { loadConfig, runDoctor, setConfigValue, ui } from '@nextpresswp/core';
+import { build } from '@nextpresswp/generator';
+import { dev } from '@nextpresswp/preview';
+import { validate } from '@nextpresswp/validator';
 import { Command } from 'commander';
 import { analyze } from './analyze.js';
 import { registerFigma } from './figma.js';
@@ -19,7 +19,8 @@ program
   .command('analyze')
   .description('detect pages, sections and assets and save config/content-schema.json')
   .option('-r, --review', 'correct detected sections interactively')
-  .action(async (options: { review?: boolean }) => {
+  .option('--figma <url-or-key>', 'analyze a Figma file instead of local HTML')
+  .action(async (options: { review?: boolean; figma?: string }) => {
     ui.banner('analyze');
     await analyze(root, options);
   });
